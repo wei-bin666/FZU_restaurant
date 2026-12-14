@@ -1,0 +1,44 @@
+<Slide style={{ width: 1280, height: 720, background: '#0B1521', position: 'relative', padding: 60, fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ position: 'absolute', top: -180, right: -120, width: 620, height: 620, borderRadius: 310, background: 'radial-gradient(circle, rgba(99,167,212,0.28) 0%, rgba(11,21,33,0) 70%)' }} />
+  <Box style={{ position: 'absolute', bottom: -240, left: -160, width: 560, height: 560, borderRadius: 280, background: 'radial-gradient(circle, rgba(37,66,143,0.35) 0%, rgba(11,21,33,0) 72%)' }} />
+
+  <Box style={{ position: 'relative', zIndex: 1, height: '100%', flexDirection: 'column', justifyContent: 'space-between' }}>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+      <Box style={{ width: 8, height: 8, borderRadius: 4, background: '#63A7D4' }} />
+      <Text style={{ fontSize: 16, color: '#8FBCE4', letterSpacing: 1.5 }}>
+        华为开发者大赛 · 福州大学站｜Agent 创新赛
+      </Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'column', gap: 28 }}>
+      <Text style={{ fontSize: 88, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.14, letterSpacing: 1 }}>
+        福大智能干饭管家
+      </Text>
+      <Box style={{ width: 96, height: 3, background: '#63A7D4' }} />
+      <Text style={{ fontSize: 28, color: '#A9CFE7', lineHeight: 1.5 }}>
+        先算清营养缺口，再决定这顿吃什么
+      </Text>
+      <Text style={{ fontSize: 19, color: '#7E97B0', lineHeight: 1.7, width: 780 }}>
+        面向福州大学铜盘校区的饮食决策助手：把「今天吃什么」从凭感觉，变成有依据的判断。
+      </Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between' }}>
+      <Box style={{ flexDirection: 'row', gap: 40 }}>
+        <Box style={{ flexDirection: 'column', gap: 8 }}>
+          <Text style={{ fontSize: 14, color: '#5F7183' }}>作品形态</Text>
+          <Text style={{ fontSize: 18, color: '#E7E8E9' }}>Web 应用 · 响应式</Text>
+        </Box>
+        <Box style={{ flexDirection: 'column', gap: 8 }}>
+          <Text style={{ fontSize: 14, color: '#5F7183' }}>开发平台</Text>
+          <Text style={{ fontSize: 18, color: '#E7E8E9' }}>华为云 CodeArts × 盘古</Text>
+        </Box>
+        <Box style={{ flexDirection: 'column', gap: 8 }}>
+          <Text style={{ fontSize: 14, color: '#5F7183' }}>数据基础</Text>
+          <Text style={{ fontSize: 18, color: '#E7E8E9' }}>268 道真实菜品</Text>
+        </Box>
+      </Box>
+      <Text style={{ fontSize: 16, color: '#5F7183' }}>2026.11</Text>
+    </Box>
+  </Box>
+</Slide>

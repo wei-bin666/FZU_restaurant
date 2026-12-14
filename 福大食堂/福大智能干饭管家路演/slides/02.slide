@@ -1,0 +1,70 @@
+<Slide style={{ width: 1280, height: 720, background: '#F2F5F9', position: 'relative', padding: 60, fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', flexDirection: 'row', gap: 40 }}>
+
+    <Box style={{ width: 350, height: '100%', background: '#0B1521', borderRadius: 8, padding: 36, flexDirection: 'column', justifyContent: 'space-between' }}>
+      <Box style={{ flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 14, color: '#6E93B8', letterSpacing: 2 }}>01 / 问题</Text>
+        <Text style={{ fontSize: 64, fontWeight: 'bold', color: '#63A7D4', lineHeight: 1.1 }}>四个</Text>
+        <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.25 }}>真实困境</Text>
+      </Box>
+      <Box style={{ flexDirection: 'column', gap: 18 }}>
+        <Box style={{ width: 48, height: 2, background: '#63A7D4' }} />
+        <Text style={{ fontSize: 18, color: '#A9CFE7', lineHeight: 1.65 }}>
+          每个学生每天都在经历，
+          <br />
+          却很少有人把它当成一个问题。
+        </Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flexDirection: 'column', height: '100%', justifyContent: 'space-between' }}>
+      <Box style={{ flexDirection: 'column', height: 520 }}>
+
+        <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 24, borderBottom: '1px solid #DDE4EC' }}>
+          <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#C3CEDB' }}>01</Text>
+          <Box style={{ flexDirection: 'column', gap: 6 }}>
+            <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#0B1521' }}>每天三次的选择题</Text>
+            <Text style={{ fontSize: 18, color: '#33475B', lineHeight: 1.5 }}>站在窗口前看着菜单发呆，最后点回那道已经吃腻的菜。</Text>
+          </Box>
+        </Box>
+
+        <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 24, borderBottom: '1px solid #DDE4EC' }}>
+          <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#C3CEDB' }}>02</Text>
+          <Box style={{ flexDirection: 'column', gap: 6 }}>
+            <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#0B1521' }}>想控热量，却没有参照</Text>
+            <Text style={{ fontSize: 18, color: '#33475B', lineHeight: 1.5 }}>不知道哪道菜油多、哪份饭超标，只能靠「少吃一点」猜。</Text>
+          </Box>
+        </Box>
+
+        <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 24, borderBottom: '1px solid #DDE4EC' }}>
+          <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#C3CEDB' }}>03</Text>
+          <Box style={{ flexDirection: 'column', gap: 6 }}>
+            <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#0B1521' }}>身体信号，没人解读</Text>
+            <Text style={{ fontSize: 18, color: '#33475B', lineHeight: 1.5 }}>嘴角起泡、掉头发、总犯困，很少有人把它和「昨天吃了什么」联系起来。</Text>
+          </Box>
+        </Box>
+
+        <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: 24 }}>
+          <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#C3CEDB' }}>04</Text>
+          <Box style={{ flexDirection: 'column', gap: 6 }}>
+            <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#0B1521' }}>忌口与预算，全靠记忆</Text>
+            <Text style={{ fontSize: 18, color: '#33475B', lineHeight: 1.5 }}>每道菜都要问一遍辣不辣、多少钱，问到连自己都嫌烦。</Text>
+          </Box>
+        </Box>
+
+      </Box>
+
+      <Box style={{ height: 56, background: '#2A5E96', borderRadius: 4, flexDirection: 'row', alignItems: 'center', paddingLeft: 24, paddingRight: 24 }}>
+        <Text style={{ fontSize: 19, color: '#FFFFFF', lineHeight: 1.4 }}>
+          <span style={{ fontWeight: 'bold' }}>结论：</span>真正的问题不是选择太少，而是做选择时没有任何依据。
+        </Text>
+      </Box>
+    </Box>
+
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 670, left: 60, right: 60, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8A97A6' }}>福大智能干饭管家</Text>
+    <Text style={{ fontSize: 14, color: '#8A97A6' }}>02</Text>
+  </Box>
+</Slide>

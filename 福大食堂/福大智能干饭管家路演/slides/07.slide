@@ -1,0 +1,62 @@
+<Slide style={{ width: 1280, height: 720, background: '#0B1521', position: 'relative', padding: 60, fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', flexDirection: 'column' }}>
+
+    <Box style={{ flexDirection: 'column', gap: 10 }}>
+      <Text style={{ fontSize: 14, color: '#6E93B8', letterSpacing: 2 }}>06 / 架构</Text>
+      <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.2 }}>三层技术栈，两个职责分工</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#2E3F4F', marginTop: 20 }} />
+
+    <Box style={{ marginTop: 40, flexDirection: 'column' }}>
+
+      <Box style={{ height: 110, background: 'rgba(255,255,255,0.04)', borderRadius: 8, paddingLeft: 24, paddingRight: 24, flexDirection: 'row', alignItems: 'center', gap: 24 }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#8FBCE4', width: 92 }}>前端</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 8 }}>
+          <Text style={{ fontSize: 19, color: '#FFFFFF', lineHeight: 1.4 }}>原生 HTML / CSS / JS　·　brain.js 规则引擎　·　ECharts</Text>
+          <Text style={{ fontSize: 15, color: '#A9CFE7', lineHeight: 1.5 }}>响应式布局，手机浏览器可直接使用</Text>
+        </Box>
+        <Text style={{ fontSize: 16, color: '#63A7D4', textAlign: 'right', width: 190, lineHeight: 1.5 }}>算缺口 · 做过滤 · 渲染卡片</Text>
+      </Box>
+
+      <Box style={{ height: 36, flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 14, color: '#5F7183' }}>↓　/api/chat　（服务端代理，密钥不下发浏览器）</Text>
+      </Box>
+
+      <Box style={{ height: 110, background: 'rgba(255,255,255,0.04)', borderRadius: 8, paddingLeft: 24, paddingRight: 24, flexDirection: 'row', alignItems: 'center', gap: 24 }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#8FBCE4', width: 92 }}>服务端</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 8 }}>
+          <Text style={{ fontSize: 19, color: '#FFFFFF', lineHeight: 1.4 }}>Node 原生 http　·　server.js　·　零第三方依赖</Text>
+          <Text style={{ fontSize: 15, color: '#A9CFE7', lineHeight: 1.5 }}>无需 npm install，一条命令即可启动</Text>
+        </Box>
+        <Text style={{ fontSize: 16, color: '#63A7D4', textAlign: 'right', width: 190, lineHeight: 1.5 }}>持密钥 · 拼 Prompt · 超时重试</Text>
+      </Box>
+
+      <Box style={{ height: 36, flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 14, color: '#5F7183' }}>↓　HTTPS　（OpenAI 兼容协议 /v2/chat/completions）</Text>
+      </Box>
+
+      <Box style={{ height: 110, background: 'rgba(99,167,212,0.1)', borderRadius: 8, paddingLeft: 24, paddingRight: 24, flexDirection: 'row', alignItems: 'center', gap: 24 }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#8FBCE4', width: 92 }}>大模型</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 8 }}>
+          <Text style={{ fontSize: 19, color: '#FFFFFF', lineHeight: 1.4 }}>华为云 ModelArts Studio　·　openpangu-2.0-pro</Text>
+          <Text style={{ fontSize: 15, color: '#A9CFE7', lineHeight: 1.5 }}>盘古系列，适配 Agent 类推理与规划任务</Text>
+        </Box>
+        <Text style={{ fontSize: 16, color: '#63A7D4', textAlign: 'right', width: 190, lineHeight: 1.5 }}>理解意图 · 组织语言</Text>
+      </Box>
+
+    </Box>
+
+    <Box style={{ marginTop: 28, flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+      <Box style={{ width: 4, height: 44, background: '#63A7D4', borderRadius: 2 }} />
+      <Text style={{ fontSize: 17, color: '#C9CCCE', lineHeight: 1.6 }}>
+        关键分工：营养数字一律由规则引擎算出，模型只把结果讲成人话——避免「看着合理但其实是编的」。
+      </Text>
+    </Box>
+
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 670, left: 60, right: 60, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#5F7183' }}>福大智能干饭管家</Text>
+    <Text style={{ fontSize: 14, color: '#5F7183' }}>07</Text>
+  </Box>
+</Slide>

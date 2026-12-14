@@ -1,0 +1,85 @@
+<Slide style={{ width: 1280, height: 720, background: '#F2F5F9', position: 'relative', padding: 60, fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', flexDirection: 'row', gap: 40 }}>
+
+    <Box style={{ width: 350, height: 445, background: '#0B1521', borderRadius: 8, padding: 32, flexDirection: 'column', justifyContent: 'space-between' }}>
+      <Box style={{ flexDirection: 'column', gap: 6 }}>
+        <Text style={{ fontSize: 14, color: '#6E93B8', letterSpacing: 2 }}>05 / 症状</Text>
+        <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 10 }}>
+          <Text style={{ fontSize: 96, fontWeight: 'bold', color: '#63A7D4', lineHeight: 1 }}>12</Text>
+          <Text style={{ fontSize: 20, color: '#FFFFFF', lineHeight: 1.4, paddingBottom: 10 }}>类身体信号</Text>
+        </Box>
+        <Text style={{ fontSize: 17, color: '#A9CFE7', lineHeight: 1.7, marginTop: 8 }}>
+          点一下你最近的状况，
+          <br />
+          系统反推该补哪类营养素。
+        </Text>
+      </Box>
+      <Box style={{ flexDirection: 'column', gap: 12 }}>
+        <Box style={{ width: 40, height: 2, background: '#63A7D4' }} />
+        <Text style={{ fontSize: 15, color: '#8FBCE4', lineHeight: 1.7 }}>
+          其中 9 类可对应到具体营养素，其余只给饮食建议与就医提示。
+        </Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'column', gap: 20 }}>
+      <Box style={{ flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 14, color: '#2A5E96', letterSpacing: 2 }}>症状 → 营养素</Text>
+        <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#0B1521', lineHeight: 1.25 }}>身体信号对应缺什么</Text>
+      </Box>
+
+      <Table
+        style={{ width: '100%', height: 348 }}
+        defaultTextStyle={{ fontSize: 17, textAlign: 'center', color: '#33475B' }}
+        defaultCellStyle={{ border: { left: { width: 1, color: '#DDE4EC' }, right: { width: 1, color: '#DDE4EC' }, top: { width: 1, color: '#DDE4EC' }, bottom: { width: 1, color: '#DDE4EC' } } }}
+        cells={[
+          [
+            { text: '身体信号', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#0B1521' } } },
+            { text: '可能相关的营养素', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#0B1521' } } },
+            { text: '饮食上怎么补', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#0B1521' } } },
+          ],
+          [
+            { text: '容易疲劳', textStyle: { bold: true, color: '#0B1521' } },
+            '铁、维C、蛋白',
+            '红肉、深色蔬菜、鸡蛋',
+          ],
+          [
+            { text: '嘴角起泡', textStyle: { bold: true, color: '#0B1521' }, cellStyle: { background: { color: '#FFFFFF' } } },
+            { text: '维A、维C、锌', cellStyle: { background: { color: '#FFFFFF' } } },
+            { text: '胡萝卜、绿叶菜、坚果', cellStyle: { background: { color: '#FFFFFF' } } },
+          ],
+          [
+            { text: '掉头发', textStyle: { bold: true, color: '#0B1521' } },
+            '铁、锌、蛋白',
+            '瘦肉、鸡蛋、豆制品',
+          ],
+          [
+            { text: '皮肤干燥', textStyle: { bold: true, color: '#0B1521' }, cellStyle: { background: { color: '#FFFFFF' } } },
+            { text: '维A、维C', cellStyle: { background: { color: '#FFFFFF' } } },
+            { text: '南瓜、西兰花、水果', cellStyle: { background: { color: '#FFFFFF' } } },
+          ],
+          [
+            { text: '舌头起包', textStyle: { bold: true, color: '#0B1521' } },
+            '锌、维C',
+            '贝类、番茄、猕猴桃',
+          ],
+          [
+            { text: '食欲不振', textStyle: { bold: true, color: '#0B1521' }, cellStyle: { background: { color: '#FFFFFF' } } },
+            { text: '锌、维C', cellStyle: { background: { color: '#FFFFFF' } } },
+            { text: '少量多餐、酸甜开胃', cellStyle: { background: { color: '#FFFFFF' } } },
+          ],
+        ]}
+      />
+
+      <Text style={{ fontSize: 15, color: '#6B7C8F', lineHeight: 1.5 }}>
+        营养建议只做常识性解释，不构成诊断；出现持续高烧、剧烈腹痛等情况会直接提示就医。
+      </Text>
+    </Box>
+
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 670, left: 60, right: 60, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8A97A6' }}>福大智能干饭管家</Text>
+    <Text style={{ fontSize: 14, color: '#8A97A6' }}>06</Text>
+  </Box>
+</Slide>

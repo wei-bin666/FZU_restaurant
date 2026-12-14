@@ -1,0 +1,58 @@
+<Slide style={{ width: 1280, height: 720, background: '#F2F5F9', position: 'relative', padding: 60, fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', flexDirection: 'column' }}>
+
+    <Box style={{ flexDirection: 'column', gap: 10 }}>
+      <Text style={{ fontSize: 14, color: '#2A5E96', letterSpacing: 2 }}>11 / 对标</Text>
+      <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#0B1521', lineHeight: 1.2 }}>对标评审维度，逐条作答</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#DDE4EC', marginTop: 20 }} />
+
+    <Table
+      style={{ width: '100%', height: 352, marginTop: 28 }}
+      defaultTextStyle={{ fontSize: 16, textAlign: 'left', color: '#33475B' }}
+      defaultCellStyle={{ border: { left: { width: 1, color: '#DDE4EC' }, right: { width: 1, color: '#DDE4EC' }, top: { width: 1, color: '#DDE4EC' }, bottom: { width: 1, color: '#DDE4EC' } } }}
+      cells={[
+        [
+          { text: '评审维度', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#0B1521' } } },
+          { text: '本作品的对应实现', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#0B1521' } } },
+        ],
+        [
+          { text: '问题说得清', textStyle: { bold: true, color: '#0B1521' }, cellStyle: { background: { color: '#FFFFFF' } } },
+          { text: '聚焦「食堂吃什么」单一场景，用营养缺口替代凭感觉推荐，痛点具体、可验证', cellStyle: { background: { color: '#FFFFFF' } } },
+        ],
+        [
+          { text: '功能跑得通', textStyle: { bold: true, color: '#0B1521' } },
+          '推荐 → 记录 → 复盘 → 再推荐 形成闭环；浏览器打开即用，无需安装',
+        ],
+        [
+          { text: 'AI 用得有理', textStyle: { bold: true, color: '#0B1521' }, cellStyle: { background: { color: '#FFFFFF' } } },
+          { text: '模型负责理解与表达，规则引擎负责计算与兜底，并有明确的三档降级', cellStyle: { background: { color: '#FFFFFF' } } },
+        ],
+        [
+          { text: '码道使用深度', textStyle: { bold: true, color: '#0B1521' } },
+          '全程在 CodeArts 码道中对话式开发，保留各阶段 Prompt 与迭代记录',
+        ],
+        [
+          { text: '数据真实性', textStyle: { bold: true, color: '#0B1521' }, cellStyle: { background: { color: '#FFFFFF' } } },
+          { text: '268 道菜全部来自本校食堂 34 张菜单实拍，逐条整理，不是套模板的假数据', cellStyle: { background: { color: '#FFFFFF' } } },
+        ],
+        [
+          { text: '拓展加分', textStyle: { bold: true, color: '#0B1521' } },
+          '响应式移动端适配、图表可视化、症状对应表、预算约束、食谱库管理',
+        ],
+      ]}
+    />
+
+    <Box style={{ marginTop: 26, height: 52, background: '#2A5E96', borderRadius: 4, flexDirection: 'row', alignItems: 'center', paddingLeft: 24, paddingRight: 24 }}>
+      <Text style={{ fontSize: 18, color: '#FFFFFF', lineHeight: 1.4 }}>
+        <span style={{ fontWeight: 'bold' }}>结论：</span>评审关心的每一栏，都能指到具体的代码、数据或页面，而不是形容词。
+      </Text>
+    </Box>
+
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 670, left: 60, right: 60, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#8A97A6' }}>福大智能干饭管家</Text>
+    <Text style={{ fontSize: 14, color: '#8A97A6' }}>12</Text>
+  </Box>
+</Slide>

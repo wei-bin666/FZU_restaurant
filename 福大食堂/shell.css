@@ -1,0 +1,176 @@
+/* ============================================================
+   一屏聊天 App 形态
+   覆盖 styles.css 里的双栏布局：整页不再纵向滚动，
+   只保留「对话区内部滚动」，推荐结果改成对话里的横滑卡片。
+   ============================================================ */
+
+/* 推荐区仍留在 DOM 里供脚本渲染，但不再显示成页面下半部分 */
+.results[hidden],
+#resultsPanel[hidden] {
+  display: none !important;
+}
+
+body {
+  overflow: hidden;
+}
+
+.shell {
+  max-width: 560px;
+  height: 100dvh;
+  padding: 0;
+  gap: 0;
+}
+
+.topbar {
+  padding: 9px 12px;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(14px);
+}
+
+.layout {
+  display: block;
+  flex: 1;
+  min-height: 0;
+}
+
+.chat {
+  height: 100%;
+  padding: 0 0 calc(10px + env(safe-area-inset-bottom));
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* 「营养对话 / 重置」这一行在小程序里没有，收起 */
+.chat-head {
+  display: none;
+}
+
+.chat-scroll {
+  padding: 12px 14px 2px;
+}
+
+.messages {
+  gap: 13px;
+}
+
+/* 防止横滑容器把父级撑宽，导致气泡与输入框溢出屏幕 */
+.shell,
+.layout,
+.chat,
+.chat-scroll,
+.messages,
+.suggests,
+.composer,
+.msg {
+  min-width: 0;
+  max-width: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.msg {
+  width: 100%;
+}
+
+/* 气泡宽度以视口为参照兜底，避免百分比在循环中失效 */
+.bubble {
+  max-width: min(82%, 78vw);
+}
+
+/* 快捷提问：单行横滑，不再换行撑高 */
+.suggests {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding: 6px 14px 2px;
+  scrollbar-width: none;
+}
+
+.suggests::-webkit-scrollbar {
+  display: none;
+}
+
+.suggests > * {
+  flex: 0 0 auto;
+}
+
+.composer {
+  margin: 8px 14px 0;
+}
+
+/* ---------- 对话内的推荐卡片 ---------- */
+.rec-block {
+  margin: 2px 0 4px 40px;
+  max-width: 100%;
+  animation: rise 0.42s var(--ease) both;
+}
+
+.rec-sub {
+  margin: 0 0 8px;
+  font-size: 11.5px;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+}
+
+.rec-rail {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 2px 2px 6px;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.rec-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.rec-rail .dish-card {
+  flex: 0 0 auto;
+  width: 236px;
+  padding: 14px 14px 13px;
+  border-radius: 18px;
+  scroll-snap-align: start;
+}
+
+.rec-more {
+  flex: 0 0 auto;
+  width: 112px;
+  display: grid;
+  place-items: center;
+  padding: 14px 10px;
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--green-deep);
+  text-align: center;
+  white-space: pre-line;
+  cursor: pointer;
+  background: rgba(233, 245, 236, 0.7);
+  border: 1px dashed #C7E2D1;
+  border-radius: 18px;
+}
+
+.rec-more:active {
+  background: var(--green-soft);
+}
+
+/* ---------- 顶栏副标题 ---------- */
+.brand-text p {
+  display: block;
+  max-width: 190px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 480px) {
+  .brand-text p {
+    display: none;
+  }
+}

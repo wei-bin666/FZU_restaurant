@@ -1,0 +1,32 @@
+<Slide style={{ width: 1280, height: 720, background: '#0B1521', position: 'relative', padding: 60, fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ position: 'absolute', top: 120, right: -160, width: 640, height: 640, borderRadius: 320, background: 'radial-gradient(circle, rgba(99,167,212,0.22) 0%, rgba(11,21,33,0) 70%)' }} />
+
+  <Box style={{ position: 'relative', zIndex: 1, height: '100%', flexDirection: 'column', justifyContent: 'space-between' }}>
+
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+      <Box style={{ width: 6, height: 6, borderRadius: 3, background: '#63A7D4' }} />
+      <Text style={{ fontSize: 14, color: '#6E93B8', letterSpacing: 2 }}>12 / 结语</Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'column', gap: 32 }}>
+      <Text style={{ fontSize: 64, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.35 }}>
+        先算缺口，
+        <br />
+        再决定吃什么。
+      </Text>
+      <Box style={{ width: 96, height: 3, background: '#63A7D4' }} />
+      <Text style={{ fontSize: 22, color: '#A9CFE7', lineHeight: 1.6 }}>
+        把「今天吃什么」从一道凭感觉的题，变成一次有依据的判断。
+      </Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between' }}>
+      <Box style={{ flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>福大智能干饭管家</Text>
+        <Text style={{ fontSize: 15, color: '#5F7183' }}>华为开发者大赛 · 福州大学站｜Web 应用 · 基于华为云 CodeArts 与盘古大模型</Text>
+      </Box>
+      <Text style={{ fontSize: 15, color: '#5F7183' }}>2026.11</Text>
+    </Box>
+
+  </Box>
+</Slide>

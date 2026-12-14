@@ -1,0 +1,5162 @@
+{
+  "campus": "福州大学铜盘校区",
+  "canteen": "京元饭堂",
+  "windows": [
+    "兰州拉面",
+    "现炒小锅菜",
+    "炖汤",
+    "福大人家",
+    "沙县小吃",
+    "鱼你沸腾",
+    "赣饭佬",
+    "鹤小面",
+    "南昌瓦罐",
+    "南浦拌饭",
+    "牛伯叔铁锅炖",
+    "小街胡同",
+    "咸菜饭",
+    "港式烧腊",
+    "京元滑蛋饭",
+    "老上海馄饨",
+    "骨汤水饺",
+    "悦轻荷轻餐",
+    "粥品面点",
+    "匠心卤",
+    "犇犇牛肉面",
+    "大内脆皮鸭",
+    "川悦冒菜",
+    "爱米渔",
+    "北海小镇",
+    "猪角猪脚饭"
+  ],
+  "tags": [
+    "面食",
+    "肉食",
+    "暖胃",
+    "清淡",
+    "家常",
+    "重口",
+    "饭食",
+    "高蛋白",
+    "汤品",
+    "滋补",
+    "高热量",
+    "素食",
+    "低卡",
+    "微辣",
+    "小吃",
+    "轻食",
+    "面点"
+  ],
+  "dishes": [
+    {
+      "id": "c1",
+      "name": "肉多多拉面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 620,
+      "price": 20,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 28
+      }
+    },
+    {
+      "id": "c2",
+      "name": "红烧牛肉面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 560,
+      "price": 15,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c3",
+      "name": "香菇鸡汤面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食",
+        "暖胃"
+      ],
+      "calories": 480,
+      "price": 13,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c4",
+      "name": "西红柿鸡蛋面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食",
+        "清淡",
+        "家常"
+      ],
+      "calories": 450,
+      "price": 13,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c5",
+      "name": "牛肉炒拉面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 540,
+      "price": 14,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c6",
+      "name": "牛肉拉面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 520,
+      "price": 15,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c7",
+      "name": "麻辣牛肉面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食",
+        "重口"
+      ],
+      "calories": 570,
+      "price": 15,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 25
+      }
+    },
+    {
+      "id": "c8",
+      "name": "牛肉刀削面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食"
+      ],
+      "calories": 460,
+      "price": 10,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c9",
+      "name": "酸汤牛肉面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 530,
+      "price": 15,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c10",
+      "name": "牛肉凉面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食"
+      ],
+      "calories": 470,
+      "price": 13,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c11",
+      "name": "青椒牛肉盖面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 520,
+      "price": 13,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c12",
+      "name": "土豆牛肉盖面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 580,
+      "price": 15,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 25
+      }
+    },
+    {
+      "id": "c13",
+      "name": "牛肉烩面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 600,
+      "price": 16,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c14",
+      "name": "葱油拌面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 440,
+      "price": 10,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 12
+      }
+    },
+    {
+      "id": "c15",
+      "name": "红烧牛肉盖饭",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 620,
+      "price": 15,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c16",
+      "name": "土豆牛肉盖饭",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 640,
+      "price": 15,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c17",
+      "name": "牛肉蛋炒饭",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "饭食"
+      ],
+      "calories": 580,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c18",
+      "name": "大盘鸡拌面",
+      "canteen": "京元饭堂",
+      "windowName": "兰州拉面",
+      "tags": [
+        "面食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 600,
+      "price": 13,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c19",
+      "name": "榕城荔枝肉",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食",
+        "家常"
+      ],
+      "calories": 260,
+      "price": 5,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c20",
+      "name": "姜葱炒花蛤",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "清淡",
+        "高蛋白"
+      ],
+      "calories": 180,
+      "price": 5,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c21",
+      "name": "萝卜排骨汤",
+      "canteen": "京元饭堂",
+      "windowName": "炖汤",
+      "tags": [
+        "清淡",
+        "暖胃",
+        "汤品"
+      ],
+      "calories": 150,
+      "price": 6,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c22",
+      "name": "虫草老鸭汤",
+      "canteen": "京元饭堂",
+      "windowName": "炖汤",
+      "tags": [
+        "汤品",
+        "滋补"
+      ],
+      "calories": 160,
+      "price": 6,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c23",
+      "name": "广式酱鸭",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食"
+      ],
+      "calories": 320,
+      "price": 6,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c24",
+      "name": "香菇滑鸡",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食",
+        "家常"
+      ],
+      "calories": 280,
+      "price": 6,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c25",
+      "name": "红烧肉",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食",
+        "重口",
+        "高热量"
+      ],
+      "calories": 480,
+      "price": 6,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 15
+      }
+    },
+    {
+      "id": "c26",
+      "name": "香煎鸡扒",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食",
+        "高蛋白"
+      ],
+      "calories": 360,
+      "price": 6,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c27",
+      "name": "口水鸡",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 300,
+      "price": 6,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c28",
+      "name": "绝味猪排",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食"
+      ],
+      "calories": 380,
+      "price": 6,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c29",
+      "name": "松子鱼",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食"
+      ],
+      "calories": 300,
+      "price": 7,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c30",
+      "name": "香油大虾",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "高蛋白",
+        "清淡"
+      ],
+      "calories": 220,
+      "price": 7,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c31",
+      "name": "淮山炒木耳",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "清淡",
+        "素食",
+        "低卡"
+      ],
+      "calories": 120,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 4
+      }
+    },
+    {
+      "id": "c32",
+      "name": "酸菜炒笋",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "清淡",
+        "素食",
+        "低卡"
+      ],
+      "calories": 110,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 3
+      }
+    },
+    {
+      "id": "c33",
+      "name": "红烧日本豆腐",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "家常"
+      ],
+      "calories": 140,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 6
+      }
+    },
+    {
+      "id": "c34",
+      "name": "清炒西兰花",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "清淡",
+        "素食",
+        "低卡"
+      ],
+      "calories": 90,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 4
+      }
+    },
+    {
+      "id": "c35",
+      "name": "家常豆腐",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "家常"
+      ],
+      "calories": 150,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 7
+      }
+    },
+    {
+      "id": "c36",
+      "name": "虎皮尖椒",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "微辣"
+      ],
+      "calories": 130,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 3
+      }
+    },
+    {
+      "id": "c37",
+      "name": "苦瓜炒蛋",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "清淡"
+      ],
+      "calories": 140,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 7
+      }
+    },
+    {
+      "id": "c38",
+      "name": "西红柿炒蛋",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "家常",
+        "清淡"
+      ],
+      "calories": 150,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 8
+      }
+    },
+    {
+      "id": "c39",
+      "name": "卤水面筋",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食"
+      ],
+      "calories": 180,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 9
+      }
+    },
+    {
+      "id": "c40",
+      "name": "清炒莴笋",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "清淡",
+        "素食",
+        "低卡"
+      ],
+      "calories": 80,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 3
+      }
+    },
+    {
+      "id": "c41",
+      "name": "虾米南瓜",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "清淡"
+      ],
+      "calories": 130,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 4
+      }
+    },
+    {
+      "id": "c42",
+      "name": "干锅花菜",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "家常"
+      ],
+      "calories": 140,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 4
+      }
+    },
+    {
+      "id": "c43",
+      "name": "肉末蒸蛋",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "家常",
+        "清淡"
+      ],
+      "calories": 160,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 9
+      }
+    },
+    {
+      "id": "c44",
+      "name": "醋溜白菜",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "清淡",
+        "素食",
+        "低卡"
+      ],
+      "calories": 70,
+      "price": 1,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 2
+      }
+    },
+    {
+      "id": "c45",
+      "name": "干锅包菜",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "家常"
+      ],
+      "calories": 110,
+      "price": 1.5,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 3
+      }
+    },
+    {
+      "id": "c46",
+      "name": "清炒冬瓜",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "清淡",
+        "素食",
+        "低卡"
+      ],
+      "calories": 60,
+      "price": 2,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 2
+      }
+    },
+    {
+      "id": "c47",
+      "name": "油淋上海青",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "清淡",
+        "素食",
+        "低卡"
+      ],
+      "calories": 70,
+      "price": 2,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 2
+      }
+    },
+    {
+      "id": "c48",
+      "name": "蒜蓉空心菜",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "清淡",
+        "素食",
+        "低卡"
+      ],
+      "calories": 70,
+      "price": 2,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 2
+      }
+    },
+    {
+      "id": "c49",
+      "name": "芙蓉蒸蛋",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "家常",
+        "清淡"
+      ],
+      "calories": 120,
+      "price": 2,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 7
+      }
+    },
+    {
+      "id": "c50",
+      "name": "酸辣土豆丝",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "微辣"
+      ],
+      "calories": 120,
+      "price": 2,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 3
+      }
+    },
+    {
+      "id": "c51",
+      "name": "清炒油麦菜",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "清淡",
+        "素食",
+        "低卡"
+      ],
+      "calories": 60,
+      "price": 2,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 2
+      }
+    },
+    {
+      "id": "c52",
+      "name": "麻婆豆腐",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "重口"
+      ],
+      "calories": 160,
+      "price": 2,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 8
+      }
+    },
+    {
+      "id": "c53",
+      "name": "辣味海带丝",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "微辣"
+      ],
+      "calories": 90,
+      "price": 2,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 3
+      }
+    },
+    {
+      "id": "c54",
+      "name": "干锅土豆片",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "家常"
+      ],
+      "calories": 150,
+      "price": 2.5,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 3
+      }
+    },
+    {
+      "id": "c55",
+      "name": "醋溜藕丁",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "清淡"
+      ],
+      "calories": 120,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 3
+      }
+    },
+    {
+      "id": "c56",
+      "name": "西芹炒香干",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "家常"
+      ],
+      "calories": 140,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 7
+      }
+    },
+    {
+      "id": "c57",
+      "name": "红油腐竹",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "重口"
+      ],
+      "calories": 180,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 9
+      }
+    },
+    {
+      "id": "c58",
+      "name": "白灼秋葵",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "清淡",
+        "素食",
+        "低卡"
+      ],
+      "calories": 80,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 3
+      }
+    },
+    {
+      "id": "c59",
+      "name": "红烧茄子",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "素食",
+        "家常"
+      ],
+      "calories": 150,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 3
+      }
+    },
+    {
+      "id": "c60",
+      "name": "木耳肉丝",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食",
+        "家常"
+      ],
+      "calories": 200,
+      "price": 4,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c61",
+      "name": "什锦炒河粉",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "面食"
+      ],
+      "calories": 380,
+      "price": 4,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 10
+      }
+    },
+    {
+      "id": "c62",
+      "name": "香肠炒蛋",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食",
+        "家常"
+      ],
+      "calories": 220,
+      "price": 4,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 12
+      }
+    },
+    {
+      "id": "c63",
+      "name": "蒜苔炒培根",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食"
+      ],
+      "calories": 240,
+      "price": 5,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c64",
+      "name": "平菇炒肉",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食",
+        "家常"
+      ],
+      "calories": 200,
+      "price": 5,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c65",
+      "name": "青椒炒肉片",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食",
+        "家常"
+      ],
+      "calories": 240,
+      "price": 5,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c66",
+      "name": "川香回锅肉",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 380,
+      "price": 5,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c67",
+      "name": "香卤鸡腿",
+      "canteen": "京元饭堂",
+      "windowName": "现炒小锅菜",
+      "tags": [
+        "肉食",
+        "高蛋白"
+      ],
+      "calories": 220,
+      "price": 5,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c68",
+      "name": "手工肉丸子",
+      "canteen": "京元饭堂",
+      "windowName": "福大人家",
+      "tags": [
+        "肉食"
+      ],
+      "calories": 90,
+      "price": 1,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 6
+      }
+    },
+    {
+      "id": "c69",
+      "name": "荔枝肉",
+      "canteen": "京元饭堂",
+      "windowName": "福大人家",
+      "tags": [
+        "肉食",
+        "家常"
+      ],
+      "calories": 280,
+      "price": 6,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c70",
+      "name": "照烧鸡肉",
+      "canteen": "京元饭堂",
+      "windowName": "福大人家",
+      "tags": [
+        "肉食",
+        "高蛋白"
+      ],
+      "calories": 300,
+      "price": 6,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c71",
+      "name": "锅包肉",
+      "canteen": "京元饭堂",
+      "windowName": "福大人家",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 360,
+      "price": 7,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c72",
+      "name": "可乐翅根",
+      "canteen": "京元饭堂",
+      "windowName": "福大人家",
+      "tags": [
+        "肉食"
+      ],
+      "calories": 340,
+      "price": 7,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c73",
+      "name": "椒麻鸡",
+      "canteen": "京元饭堂",
+      "windowName": "福大人家",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 280,
+      "price": 7,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c74",
+      "name": "红烧鸡肉",
+      "canteen": "京元饭堂",
+      "windowName": "福大人家",
+      "tags": [
+        "肉食"
+      ],
+      "calories": 320,
+      "price": 7,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c75",
+      "name": "江西炒鸭",
+      "canteen": "京元饭堂",
+      "windowName": "福大人家",
+      "tags": [
+        "肉食",
+        "微辣"
+      ],
+      "calories": 300,
+      "price": 7,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c76",
+      "name": "青椒肉片",
+      "canteen": "京元饭堂",
+      "windowName": "福大人家",
+      "tags": [
+        "肉食",
+        "家常"
+      ],
+      "calories": 240,
+      "price": 8,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c77",
+      "name": "东坡肉",
+      "canteen": "京元饭堂",
+      "windowName": "福大人家",
+      "tags": [
+        "肉食",
+        "高热量"
+      ],
+      "calories": 460,
+      "price": 8,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c78",
+      "name": "牛肉炖土豆",
+      "canteen": "京元饭堂",
+      "windowName": "福大人家",
+      "tags": [
+        "肉食",
+        "高蛋白"
+      ],
+      "calories": 320,
+      "price": 8,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c79",
+      "name": "麻婆豆腐",
+      "canteen": "京元饭堂",
+      "windowName": "福大人家",
+      "tags": [
+        "素食",
+        "重口"
+      ],
+      "calories": 160,
+      "price": 2,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 8
+      }
+    },
+    {
+      "id": "c80",
+      "name": "干锅土豆片",
+      "canteen": "京元饭堂",
+      "windowName": "福大人家",
+      "tags": [
+        "素食",
+        "家常"
+      ],
+      "calories": 150,
+      "price": 3,
+      "nutrition": {
+        "iron": 1.4,
+        "zinc": 0.9,
+        "vitaminA": 220,
+        "vitaminC": 35,
+        "protein": 3
+      }
+    },
+    {
+      "id": "c81",
+      "name": "鸡腿饭",
+      "canteen": "京元饭堂",
+      "windowName": "沙县小吃",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 560,
+      "price": 12,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c82",
+      "name": "鸭腿饭",
+      "canteen": "京元饭堂",
+      "windowName": "沙县小吃",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 580,
+      "price": 15,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c83",
+      "name": "台式卤肉饭",
+      "canteen": "京元饭堂",
+      "windowName": "沙县小吃",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 600,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c84",
+      "name": "梅菜扣肉饭",
+      "canteen": "京元饭堂",
+      "windowName": "沙县小吃",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 620,
+      "price": 15,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c85",
+      "name": "香辣鸡杂饭",
+      "canteen": "京元饭堂",
+      "windowName": "沙县小吃",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 560,
+      "price": 15,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c86",
+      "name": "腐竹烧肉饭",
+      "canteen": "京元饭堂",
+      "windowName": "沙县小吃",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 580,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c87",
+      "name": "鱼香茄子饭",
+      "canteen": "京元饭堂",
+      "windowName": "沙县小吃",
+      "tags": [
+        "饭食",
+        "家常"
+      ],
+      "calories": 520,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 12
+      }
+    },
+    {
+      "id": "c88",
+      "name": "扁肉",
+      "canteen": "京元饭堂",
+      "windowName": "沙县小吃",
+      "tags": [
+        "小吃",
+        "面食"
+      ],
+      "calories": 320,
+      "price": 7,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c89",
+      "name": "拌面",
+      "canteen": "京元饭堂",
+      "windowName": "沙县小吃",
+      "tags": [
+        "面食"
+      ],
+      "calories": 420,
+      "price": 7,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 12
+      }
+    },
+    {
+      "id": "c90",
+      "name": "蒸饺",
+      "canteen": "京元饭堂",
+      "windowName": "沙县小吃",
+      "tags": [
+        "小吃"
+      ],
+      "calories": 300,
+      "price": 5,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c91",
+      "name": "牛肉面",
+      "canteen": "京元饭堂",
+      "windowName": "沙县小吃",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 480,
+      "price": 8,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c92",
+      "name": "杂酱面",
+      "canteen": "京元饭堂",
+      "windowName": "沙县小吃",
+      "tags": [
+        "面食"
+      ],
+      "calories": 460,
+      "price": 8,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c93",
+      "name": "金汤肥牛面",
+      "canteen": "京元饭堂",
+      "windowName": "沙县小吃",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 560,
+      "price": 15,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c94",
+      "name": "藤椒番茄鱼片",
+      "canteen": "京元饭堂",
+      "windowName": "鱼你沸腾",
+      "tags": [
+        "肉食",
+        "高蛋白"
+      ],
+      "calories": 420,
+      "price": 13.9,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c95",
+      "name": "麻辣肉片",
+      "canteen": "京元饭堂",
+      "windowName": "鱼你沸腾",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 480,
+      "price": 14.9,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c96",
+      "name": "老坛酸菜鱼片",
+      "canteen": "京元饭堂",
+      "windowName": "鱼你沸腾",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 440,
+      "price": 13.9,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c97",
+      "name": "青椒牛蛙",
+      "canteen": "京元饭堂",
+      "windowName": "鱼你沸腾",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 460,
+      "price": 14.9,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c98",
+      "name": "小笋炒肉",
+      "canteen": "京元饭堂",
+      "windowName": "赣饭佬",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 420,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c99",
+      "name": "梅干菜烧鸡",
+      "canteen": "京元饭堂",
+      "windowName": "赣饭佬",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 460,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c100",
+      "name": "多味小炒鸡",
+      "canteen": "京元饭堂",
+      "windowName": "赣饭佬",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 440,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c101",
+      "name": "外婆菜炒蛋",
+      "canteen": "京元饭堂",
+      "windowName": "赣饭佬",
+      "tags": [
+        "饭食",
+        "家常"
+      ],
+      "calories": 400,
+      "price": 12,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c102",
+      "name": "川味回锅肉",
+      "canteen": "京元饭堂",
+      "windowName": "赣饭佬",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 520,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c103",
+      "name": "孜然肉片",
+      "canteen": "京元饭堂",
+      "windowName": "赣饭佬",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 440,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c104",
+      "name": "香菇烧鸡",
+      "canteen": "京元饭堂",
+      "windowName": "赣饭佬",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 440,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c105",
+      "name": "酸辣鸡杂",
+      "canteen": "京元饭堂",
+      "windowName": "赣饭佬",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 420,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c106",
+      "name": "辣椒炒肉",
+      "canteen": "京元饭堂",
+      "windowName": "赣饭佬",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 460,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c107",
+      "name": "小炒黄牛肉",
+      "canteen": "京元饭堂",
+      "windowName": "赣饭佬",
+      "tags": [
+        "饭食",
+        "肉食",
+        "高蛋白"
+      ],
+      "calories": 480,
+      "price": 16,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c108",
+      "name": "干溜豌杂面",
+      "canteen": "京元饭堂",
+      "windowName": "鹤小面",
+      "tags": [
+        "面食",
+        "重口"
+      ],
+      "calories": 480,
+      "price": 11,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c109",
+      "name": "重庆小面",
+      "canteen": "京元饭堂",
+      "windowName": "鹤小面",
+      "tags": [
+        "面食",
+        "重口"
+      ],
+      "calories": 460,
+      "price": 11,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c110",
+      "name": "肉沫酸辣粉",
+      "canteen": "京元饭堂",
+      "windowName": "鹤小面",
+      "tags": [
+        "面食",
+        "重口"
+      ],
+      "calories": 440,
+      "price": 11,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c111",
+      "name": "招牌杂酱面",
+      "canteen": "京元饭堂",
+      "windowName": "鹤小面",
+      "tags": [
+        "面食"
+      ],
+      "calories": 500,
+      "price": 12,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c112",
+      "name": "牛肉担担面",
+      "canteen": "京元饭堂",
+      "windowName": "鹤小面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 560,
+      "price": 15,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c113",
+      "name": "螺蛳粉",
+      "canteen": "京元饭堂",
+      "windowName": "鹤小面",
+      "tags": [
+        "面食",
+        "重口"
+      ],
+      "calories": 480,
+      "price": 12,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c114",
+      "name": "热干面",
+      "canteen": "京元饭堂",
+      "windowName": "鹤小面",
+      "tags": [
+        "面食"
+      ],
+      "calories": 420,
+      "price": 6,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 12
+      }
+    },
+    {
+      "id": "c115",
+      "name": "凉皮",
+      "canteen": "京元饭堂",
+      "windowName": "鹤小面",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 360,
+      "price": 8,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 8
+      }
+    },
+    {
+      "id": "c116",
+      "name": "西红柿鸡蛋面",
+      "canteen": "京元饭堂",
+      "windowName": "鹤小面",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 420,
+      "price": 9,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c117",
+      "name": "红烧肥肠面",
+      "canteen": "京元饭堂",
+      "windowName": "鹤小面",
+      "tags": [
+        "面食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 560,
+      "price": 14,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c118",
+      "name": "红烧排骨面",
+      "canteen": "京元饭堂",
+      "windowName": "鹤小面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 560,
+      "price": 15,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c119",
+      "name": "蜀味酸辣粉",
+      "canteen": "京元饭堂",
+      "windowName": "鹤小面",
+      "tags": [
+        "面食",
+        "重口"
+      ],
+      "calories": 440,
+      "price": 12,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 12
+      }
+    },
+    {
+      "id": "c120",
+      "name": "鸡蛋肉饼汤",
+      "canteen": "京元饭堂",
+      "windowName": "南昌瓦罐",
+      "tags": [
+        "汤品",
+        "清淡"
+      ],
+      "calories": 160,
+      "price": 6,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c121",
+      "name": "香菇肉饼汤",
+      "canteen": "京元饭堂",
+      "windowName": "南昌瓦罐",
+      "tags": [
+        "汤品",
+        "清淡"
+      ],
+      "calories": 180,
+      "price": 6,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c122",
+      "name": "皮蛋肉饼汤",
+      "canteen": "京元饭堂",
+      "windowName": "南昌瓦罐",
+      "tags": [
+        "汤品"
+      ],
+      "calories": 180,
+      "price": 6,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c123",
+      "name": "虫草花枸杞肉饼汤",
+      "canteen": "京元饭堂",
+      "windowName": "南昌瓦罐",
+      "tags": [
+        "汤品",
+        "滋补"
+      ],
+      "calories": 160,
+      "price": 6,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c124",
+      "name": "萝卜排骨汤",
+      "canteen": "京元饭堂",
+      "windowName": "南昌瓦罐",
+      "tags": [
+        "汤品",
+        "清淡"
+      ],
+      "calories": 150,
+      "price": 6,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c125",
+      "name": "海带排骨汤",
+      "canteen": "京元饭堂",
+      "windowName": "南昌瓦罐",
+      "tags": [
+        "汤品",
+        "清淡"
+      ],
+      "calories": 160,
+      "price": 6,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c126",
+      "name": "莲藕排骨汤",
+      "canteen": "京元饭堂",
+      "windowName": "南昌瓦罐",
+      "tags": [
+        "汤品",
+        "清淡"
+      ],
+      "calories": 180,
+      "price": 6,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c127",
+      "name": "玉米排骨汤",
+      "canteen": "京元饭堂",
+      "windowName": "南昌瓦罐",
+      "tags": [
+        "汤品",
+        "清淡"
+      ],
+      "calories": 180,
+      "price": 6,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c128",
+      "name": "茶树菇排骨汤",
+      "canteen": "京元饭堂",
+      "windowName": "南昌瓦罐",
+      "tags": [
+        "汤品",
+        "清淡"
+      ],
+      "calories": 160,
+      "price": 6,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c129",
+      "name": "香酥大鸡排饭",
+      "canteen": "京元饭堂",
+      "windowName": "南浦拌饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 620,
+      "price": 12.8,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c130",
+      "name": "芝士卡拉面",
+      "canteen": "京元饭堂",
+      "windowName": "南浦拌饭",
+      "tags": [
+        "面食"
+      ],
+      "calories": 560,
+      "price": 13.8,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c131",
+      "name": "泡菜五花肉拌饭",
+      "canteen": "京元饭堂",
+      "windowName": "南浦拌饭",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 640,
+      "price": 12.8,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c132",
+      "name": "烤肉拌饭",
+      "canteen": "京元饭堂",
+      "windowName": "南浦拌饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 600,
+      "price": 13.8,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c133",
+      "name": "韩式炸鸡拌饭",
+      "canteen": "京元饭堂",
+      "windowName": "南浦拌饭",
+      "tags": [
+        "饭食",
+        "肉食",
+        "高热量"
+      ],
+      "calories": 680,
+      "price": 16.8,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c134",
+      "name": "招牌肥牛拌饭",
+      "canteen": "京元饭堂",
+      "windowName": "南浦拌饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 640,
+      "price": 15.8,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c135",
+      "name": "香辣鸡排拌饭",
+      "canteen": "京元饭堂",
+      "windowName": "南浦拌饭",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 660,
+      "price": 15.8,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c136",
+      "name": "招牌地锅鸡",
+      "canteen": "京元饭堂",
+      "windowName": "牛伯叔铁锅炖",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 620,
+      "price": 15,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c137",
+      "name": "地锅肉片面",
+      "canteen": "京元饭堂",
+      "windowName": "牛伯叔铁锅炖",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 560,
+      "price": 13,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c138",
+      "name": "地锅鸡片面",
+      "canteen": "京元饭堂",
+      "windowName": "牛伯叔铁锅炖",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 580,
+      "price": 14,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c139",
+      "name": "地锅酥肉面",
+      "canteen": "京元饭堂",
+      "windowName": "牛伯叔铁锅炖",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 600,
+      "price": 14,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c140",
+      "name": "招牌黑金红烧肉饭",
+      "canteen": "京元饭堂",
+      "windowName": "牛伯叔铁锅炖",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 640,
+      "price": 13.9,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c141",
+      "name": "烟火烧烤煎肉饭",
+      "canteen": "京元饭堂",
+      "windowName": "牛伯叔铁锅炖",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 620,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c142",
+      "name": "初恋糖醋贝贝鸡饭",
+      "canteen": "京元饭堂",
+      "windowName": "牛伯叔铁锅炖",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 600,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c143",
+      "name": "红烧牛肉面",
+      "canteen": "京元饭堂",
+      "windowName": "小街胡同",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 540,
+      "price": 13,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c144",
+      "name": "招牌牛杂面",
+      "canteen": "京元饭堂",
+      "windowName": "小街胡同",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 560,
+      "price": 17,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c145",
+      "name": "秘制牛肉面",
+      "canteen": "京元饭堂",
+      "windowName": "小街胡同",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 540,
+      "price": 13,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c146",
+      "name": "鸡丝汤面",
+      "canteen": "京元饭堂",
+      "windowName": "小街胡同",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 460,
+      "price": 13,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c147",
+      "name": "牛肉汤面",
+      "canteen": "京元饭堂",
+      "windowName": "小街胡同",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 520,
+      "price": 15,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c148",
+      "name": "牛肚汤面",
+      "canteen": "京元饭堂",
+      "windowName": "小街胡同",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 520,
+      "price": 15,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c149",
+      "name": "酸辣汤面",
+      "canteen": "京元饭堂",
+      "windowName": "小街胡同",
+      "tags": [
+        "面食",
+        "重口"
+      ],
+      "calories": 440,
+      "price": 13,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 12
+      }
+    },
+    {
+      "id": "c150",
+      "name": "蔬菜汤面",
+      "canteen": "京元饭堂",
+      "windowName": "小街胡同",
+      "tags": [
+        "面食",
+        "清淡",
+        "素食"
+      ],
+      "calories": 360,
+      "price": 9,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 8
+      }
+    },
+    {
+      "id": "c151",
+      "name": "肉沫炸酱面",
+      "canteen": "京元饭堂",
+      "windowName": "小街胡同",
+      "tags": [
+        "面食"
+      ],
+      "calories": 480,
+      "price": 11,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c152",
+      "name": "麻酱鸡丝拌面",
+      "canteen": "京元饭堂",
+      "windowName": "小街胡同",
+      "tags": [
+        "面食"
+      ],
+      "calories": 540,
+      "price": 17,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c153",
+      "name": "西红柿鸡蛋拌面",
+      "canteen": "京元饭堂",
+      "windowName": "小街胡同",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 460,
+      "price": 12,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c154",
+      "name": "火鸡拌面",
+      "canteen": "京元饭堂",
+      "windowName": "小街胡同",
+      "tags": [
+        "面食",
+        "重口"
+      ],
+      "calories": 440,
+      "price": 10,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 12
+      }
+    },
+    {
+      "id": "c155",
+      "name": "蜜汁叉烧饭",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 620,
+      "price": 9.9,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c156",
+      "name": "招牌口水鸡套餐",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 600,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c157",
+      "name": "黑椒肉排套餐",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 640,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c158",
+      "name": "香酥鸡排套餐",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 660,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c159",
+      "name": "葱油烤鸭套餐",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 620,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c160",
+      "name": "卤肉套餐",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 640,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c161",
+      "name": "照烧鸡套餐",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 620,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c162",
+      "name": "梅菜扣肉套餐",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 640,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c163",
+      "name": "荔枝肉套餐",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 600,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c164",
+      "name": "可乐鸡翅套餐",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 660,
+      "price": 16,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c165",
+      "name": "黑椒肉片",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "肉食"
+      ],
+      "calories": 300,
+      "price": 7,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c166",
+      "name": "农家小酥肉",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "肉食"
+      ],
+      "calories": 340,
+      "price": 7,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c167",
+      "name": "红烧排骨",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "肉食"
+      ],
+      "calories": 360,
+      "price": 9,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c168",
+      "name": "辣椒炒肉片",
+      "canteen": "京元饭堂",
+      "windowName": "咸菜饭",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 320,
+      "price": 9,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c169",
+      "name": "脆皮烧鸭饭",
+      "canteen": "京元饭堂",
+      "windowName": "港式烧腊",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 640,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c170",
+      "name": "烧鸭腿饭",
+      "canteen": "京元饭堂",
+      "windowName": "港式烧腊",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 620,
+      "price": 12,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c171",
+      "name": "蜜汁叉烧饭",
+      "canteen": "京元饭堂",
+      "windowName": "港式烧腊",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 660,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c172",
+      "name": "脆皮五花饭",
+      "canteen": "京元饭堂",
+      "windowName": "港式烧腊",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 680,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c173",
+      "name": "黑椒猪排饭",
+      "canteen": "京元饭堂",
+      "windowName": "港式烧腊",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 620,
+      "price": 12,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c174",
+      "name": "广式鸡排饭",
+      "canteen": "京元饭堂",
+      "windowName": "港式烧腊",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 560,
+      "price": 10,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c175",
+      "name": "滑蛋肉片盖饭",
+      "canteen": "京元饭堂",
+      "windowName": "港式烧腊",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 600,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c176",
+      "name": "火腿鸡蛋盖饭",
+      "canteen": "京元饭堂",
+      "windowName": "港式烧腊",
+      "tags": [
+        "饭食",
+        "家常"
+      ],
+      "calories": 580,
+      "price": 12,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c177",
+      "name": "青椒肉丝盖饭",
+      "canteen": "京元饭堂",
+      "windowName": "港式烧腊",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 600,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c178",
+      "name": "土豆肉丝盖饭",
+      "canteen": "京元饭堂",
+      "windowName": "港式烧腊",
+      "tags": [
+        "饭食",
+        "家常"
+      ],
+      "calories": 580,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c179",
+      "name": "番茄滑蛋饭",
+      "canteen": "京元饭堂",
+      "windowName": "京元滑蛋饭",
+      "tags": [
+        "饭食",
+        "清淡",
+        "家常"
+      ],
+      "calories": 480,
+      "price": 9.8,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c180",
+      "name": "香肠滑蛋饭",
+      "canteen": "京元饭堂",
+      "windowName": "京元滑蛋饭",
+      "tags": [
+        "饭食",
+        "家常"
+      ],
+      "calories": 540,
+      "price": 11,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c181",
+      "name": "番茄肉沫滑蛋饭",
+      "canteen": "京元饭堂",
+      "windowName": "京元滑蛋饭",
+      "tags": [
+        "饭食",
+        "家常"
+      ],
+      "calories": 540,
+      "price": 11,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c182",
+      "name": "肉沫茄子滑蛋饭",
+      "canteen": "京元饭堂",
+      "windowName": "京元滑蛋饭",
+      "tags": [
+        "饭食",
+        "家常"
+      ],
+      "calories": 560,
+      "price": 12,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c183",
+      "name": "鱼香肉丝滑蛋饭",
+      "canteen": "京元饭堂",
+      "windowName": "京元滑蛋饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 580,
+      "price": 12.9,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c184",
+      "name": "咖喱鸡块滑蛋饭",
+      "canteen": "京元饭堂",
+      "windowName": "京元滑蛋饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 600,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c185",
+      "name": "广式腊肠滑蛋饭",
+      "canteen": "京元饭堂",
+      "windowName": "京元滑蛋饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 600,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c186",
+      "name": "番茄虾仁滑蛋饭",
+      "canteen": "京元饭堂",
+      "windowName": "京元滑蛋饭",
+      "tags": [
+        "饭食",
+        "高蛋白",
+        "清淡"
+      ],
+      "calories": 560,
+      "price": 15.9,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c187",
+      "name": "烈火牛肉滑蛋饭",
+      "canteen": "京元饭堂",
+      "windowName": "京元滑蛋饭",
+      "tags": [
+        "饭食",
+        "肉食",
+        "高蛋白"
+      ],
+      "calories": 640,
+      "price": 15.9,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 28
+      }
+    },
+    {
+      "id": "c188",
+      "name": "金牌鲜肉馄饨",
+      "canteen": "京元饭堂",
+      "windowName": "老上海馄饨",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 320,
+      "price": 8,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c189",
+      "name": "紫菜虾米馄饨",
+      "canteen": "京元饭堂",
+      "windowName": "老上海馄饨",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 320,
+      "price": 9,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c190",
+      "name": "香菇鲜肉馄饨",
+      "canteen": "京元饭堂",
+      "windowName": "老上海馄饨",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 340,
+      "price": 9,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c191",
+      "name": "玉米鲜肉馄饨",
+      "canteen": "京元饭堂",
+      "windowName": "老上海馄饨",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 340,
+      "price": 9,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c192",
+      "name": "虾仁鲜肉馄饨",
+      "canteen": "京元饭堂",
+      "windowName": "老上海馄饨",
+      "tags": [
+        "面食",
+        "高蛋白"
+      ],
+      "calories": 360,
+      "price": 10,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c193",
+      "name": "蟹黄鲜肉馄饨",
+      "canteen": "京元饭堂",
+      "windowName": "老上海馄饨",
+      "tags": [
+        "面食",
+        "高蛋白"
+      ],
+      "calories": 380,
+      "price": 10,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c194",
+      "name": "莆田咸饭",
+      "canteen": "京元饭堂",
+      "windowName": "老上海馄饨",
+      "tags": [
+        "饭食"
+      ],
+      "calories": 440,
+      "price": 7,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 12
+      }
+    },
+    {
+      "id": "c195",
+      "name": "港式馄饨面",
+      "canteen": "京元饭堂",
+      "windowName": "老上海馄饨",
+      "tags": [
+        "面食"
+      ],
+      "calories": 480,
+      "price": 13,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c196",
+      "name": "闽南猪脚面",
+      "canteen": "京元饭堂",
+      "windowName": "老上海馄饨",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 540,
+      "price": 14,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c197",
+      "name": "酱香肥肠面",
+      "canteen": "京元饭堂",
+      "windowName": "老上海馄饨",
+      "tags": [
+        "面食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 560,
+      "price": 14,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c198",
+      "name": "玉米鲜肉饺",
+      "canteen": "京元饭堂",
+      "windowName": "骨汤水饺",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 380,
+      "price": 11,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c199",
+      "name": "荠菜鲜肉饺",
+      "canteen": "京元饭堂",
+      "windowName": "骨汤水饺",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 380,
+      "price": 11,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c200",
+      "name": "白菜鲜肉饺",
+      "canteen": "京元饭堂",
+      "windowName": "骨汤水饺",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 360,
+      "price": 11,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c201",
+      "name": "香菇鲜肉饺",
+      "canteen": "京元饭堂",
+      "windowName": "骨汤水饺",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 380,
+      "price": 11,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c202",
+      "name": "牛肉大葱饺",
+      "canteen": "京元饭堂",
+      "windowName": "骨汤水饺",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 460,
+      "price": 23,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c203",
+      "name": "虾仁三鲜饺",
+      "canteen": "京元饭堂",
+      "windowName": "骨汤水饺",
+      "tags": [
+        "面食",
+        "高蛋白"
+      ],
+      "calories": 420,
+      "price": 17,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c204",
+      "name": "手工鲜肉大馄饨",
+      "canteen": "京元饭堂",
+      "windowName": "骨汤水饺",
+      "tags": [
+        "面食",
+        "清淡"
+      ],
+      "calories": 360,
+      "price": 11,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c205",
+      "name": "福州鱼丸",
+      "canteen": "京元饭堂",
+      "windowName": "骨汤水饺",
+      "tags": [
+        "小吃",
+        "清淡"
+      ],
+      "calories": 180,
+      "price": 6,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 12
+      }
+    },
+    {
+      "id": "c206",
+      "name": "香煎鸡排谷物饭",
+      "canteen": "京元饭堂",
+      "windowName": "悦轻荷轻餐",
+      "tags": [
+        "轻食",
+        "高蛋白"
+      ],
+      "calories": 520,
+      "price": 12,
+      "nutrition": {
+        "iron": 1.6,
+        "zinc": 1.8,
+        "vitaminA": 260,
+        "vitaminC": 40,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c207",
+      "name": "奥尔良鸡腿谷物饭",
+      "canteen": "京元饭堂",
+      "windowName": "悦轻荷轻餐",
+      "tags": [
+        "轻食",
+        "高蛋白"
+      ],
+      "calories": 560,
+      "price": 13,
+      "nutrition": {
+        "iron": 1.6,
+        "zinc": 1.8,
+        "vitaminA": 260,
+        "vitaminC": 40,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c208",
+      "name": "孜然鸡胸谷物饭",
+      "canteen": "京元饭堂",
+      "windowName": "悦轻荷轻餐",
+      "tags": [
+        "轻食",
+        "高蛋白",
+        "低卡"
+      ],
+      "calories": 500,
+      "price": 13,
+      "nutrition": {
+        "iron": 1.6,
+        "zinc": 1.8,
+        "vitaminA": 260,
+        "vitaminC": 40,
+        "protein": 28
+      }
+    },
+    {
+      "id": "c209",
+      "name": "照烧鸡腿谷物饭",
+      "canteen": "京元饭堂",
+      "windowName": "悦轻荷轻餐",
+      "tags": [
+        "轻食",
+        "高蛋白"
+      ],
+      "calories": 560,
+      "price": 13,
+      "nutrition": {
+        "iron": 1.6,
+        "zinc": 1.8,
+        "vitaminA": 260,
+        "vitaminC": 40,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c210",
+      "name": "金枪鱼泥谷物饭",
+      "canteen": "京元饭堂",
+      "windowName": "悦轻荷轻餐",
+      "tags": [
+        "轻食",
+        "高蛋白",
+        "低卡"
+      ],
+      "calories": 480,
+      "price": 15,
+      "nutrition": {
+        "iron": 1.6,
+        "zinc": 1.8,
+        "vitaminA": 260,
+        "vitaminC": 40,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c211",
+      "name": "香煎鸡排沙拉",
+      "canteen": "京元饭堂",
+      "windowName": "悦轻荷轻餐",
+      "tags": [
+        "轻食",
+        "低卡",
+        "高蛋白"
+      ],
+      "calories": 320,
+      "price": 12,
+      "nutrition": {
+        "iron": 1.6,
+        "zinc": 1.8,
+        "vitaminA": 260,
+        "vitaminC": 40,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c212",
+      "name": "奥尔良鸡腿沙拉",
+      "canteen": "京元饭堂",
+      "windowName": "悦轻荷轻餐",
+      "tags": [
+        "轻食",
+        "低卡",
+        "高蛋白"
+      ],
+      "calories": 360,
+      "price": 13,
+      "nutrition": {
+        "iron": 1.6,
+        "zinc": 1.8,
+        "vitaminA": 260,
+        "vitaminC": 40,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c213",
+      "name": "黑椒鸡胸沙拉",
+      "canteen": "京元饭堂",
+      "windowName": "悦轻荷轻餐",
+      "tags": [
+        "轻食",
+        "低卡",
+        "高蛋白"
+      ],
+      "calories": 300,
+      "price": 13,
+      "nutrition": {
+        "iron": 1.6,
+        "zinc": 1.8,
+        "vitaminA": 260,
+        "vitaminC": 40,
+        "protein": 28
+      }
+    },
+    {
+      "id": "c214",
+      "name": "白粥",
+      "canteen": "京元饭堂",
+      "windowName": "粥品面点",
+      "tags": [
+        "清淡",
+        "低卡",
+        "素食"
+      ],
+      "calories": 90,
+      "price": 1,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 3
+      }
+    },
+    {
+      "id": "c215",
+      "name": "黑米八宝粥",
+      "canteen": "京元饭堂",
+      "windowName": "粥品面点",
+      "tags": [
+        "清淡",
+        "素食"
+      ],
+      "calories": 220,
+      "price": 4,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 6
+      }
+    },
+    {
+      "id": "c216",
+      "name": "小米南瓜粥",
+      "canteen": "京元饭堂",
+      "windowName": "粥品面点",
+      "tags": [
+        "清淡",
+        "素食",
+        "低卡"
+      ],
+      "calories": 180,
+      "price": 4,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 5
+      }
+    },
+    {
+      "id": "c217",
+      "name": "香菇鸡肉粥",
+      "canteen": "京元饭堂",
+      "windowName": "粥品面点",
+      "tags": [
+        "清淡",
+        "暖胃"
+      ],
+      "calories": 240,
+      "price": 4,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 14
+      }
+    },
+    {
+      "id": "c218",
+      "name": "原味豆浆",
+      "canteen": "京元饭堂",
+      "windowName": "粥品面点",
+      "tags": [
+        "清淡",
+        "素食"
+      ],
+      "calories": 120,
+      "price": 2,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 8
+      }
+    },
+    {
+      "id": "c219",
+      "name": "鲜肉包",
+      "canteen": "京元饭堂",
+      "windowName": "粥品面点",
+      "tags": [
+        "面点"
+      ],
+      "calories": 200,
+      "price": 2,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 8
+      }
+    },
+    {
+      "id": "c220",
+      "name": "香菇青菜包",
+      "canteen": "京元饭堂",
+      "windowName": "粥品面点",
+      "tags": [
+        "面点",
+        "素食"
+      ],
+      "calories": 180,
+      "price": 2,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 6
+      }
+    },
+    {
+      "id": "c221",
+      "name": "牛肉包",
+      "canteen": "京元饭堂",
+      "windowName": "粥品面点",
+      "tags": [
+        "面点",
+        "肉食"
+      ],
+      "calories": 240,
+      "price": 3,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 10
+      }
+    },
+    {
+      "id": "c222",
+      "name": "红糖开花馒头",
+      "canteen": "京元饭堂",
+      "windowName": "粥品面点",
+      "tags": [
+        "面点",
+        "素食"
+      ],
+      "calories": 160,
+      "price": 1.5,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 5
+      }
+    },
+    {
+      "id": "c223",
+      "name": "烧麦",
+      "canteen": "京元饭堂",
+      "windowName": "粥品面点",
+      "tags": [
+        "面点"
+      ],
+      "calories": 180,
+      "price": 2,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 7
+      }
+    },
+    {
+      "id": "c224",
+      "name": "手工白馒头",
+      "canteen": "京元饭堂",
+      "windowName": "粥品面点",
+      "tags": [
+        "面点",
+        "素食",
+        "低卡"
+      ],
+      "calories": 140,
+      "price": 1,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 5
+      }
+    },
+    {
+      "id": "c225",
+      "name": "牛肉饼",
+      "canteen": "京元饭堂",
+      "windowName": "粥品面点",
+      "tags": [
+        "面点",
+        "肉食"
+      ],
+      "calories": 320,
+      "price": 4.5,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 12
+      }
+    },
+    {
+      "id": "c226",
+      "name": "手抓饼",
+      "canteen": "京元饭堂",
+      "windowName": "粥品面点",
+      "tags": [
+        "面点"
+      ],
+      "calories": 420,
+      "price": 7,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 12
+      }
+    },
+    {
+      "id": "c227",
+      "name": "锅包肉饭",
+      "canteen": "京元饭堂",
+      "windowName": "匠心卤",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 600,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c228",
+      "name": "招牌肘子饭",
+      "canteen": "京元饭堂",
+      "windowName": "匠心卤",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 660,
+      "price": 15,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c229",
+      "name": "卤肉饭",
+      "canteen": "京元饭堂",
+      "windowName": "匠心卤",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 620,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c230",
+      "name": "白切鸡饭",
+      "canteen": "京元饭堂",
+      "windowName": "匠心卤",
+      "tags": [
+        "饭食",
+        "肉食",
+        "清淡"
+      ],
+      "calories": 580,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c231",
+      "name": "椒麻鸡饭",
+      "canteen": "京元饭堂",
+      "windowName": "匠心卤",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 600,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c232",
+      "name": "卤汁鸡腿饭",
+      "canteen": "京元饭堂",
+      "windowName": "匠心卤",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 560,
+      "price": 11,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c233",
+      "name": "卤汁鸭腿饭",
+      "canteen": "京元饭堂",
+      "windowName": "匠心卤",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 580,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c234",
+      "name": "麻婆豆腐饭",
+      "canteen": "京元饭堂",
+      "windowName": "匠心卤",
+      "tags": [
+        "饭食",
+        "素食",
+        "重口"
+      ],
+      "calories": 480,
+      "price": 9,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 12
+      }
+    },
+    {
+      "id": "c235",
+      "name": "牛肉拌粉",
+      "canteen": "京元饭堂",
+      "windowName": "犇犇牛肉面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 520,
+      "price": 14,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c236",
+      "name": "牛杂拌粉",
+      "canteen": "京元饭堂",
+      "windowName": "犇犇牛肉面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 540,
+      "price": 14,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c237",
+      "name": "红烧牛肉粉",
+      "canteen": "京元饭堂",
+      "windowName": "犇犇牛肉面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 560,
+      "price": 15,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c238",
+      "name": "牛肉汤",
+      "canteen": "京元饭堂",
+      "windowName": "犇犇牛肉面",
+      "tags": [
+        "汤品",
+        "肉食"
+      ],
+      "calories": 240,
+      "price": 10,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c239",
+      "name": "牛杂汤",
+      "canteen": "京元饭堂",
+      "windowName": "犇犇牛肉面",
+      "tags": [
+        "汤品",
+        "肉食"
+      ],
+      "calories": 220,
+      "price": 10,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c240",
+      "name": "牛肉丸汤",
+      "canteen": "京元饭堂",
+      "windowName": "犇犇牛肉面",
+      "tags": [
+        "汤品",
+        "肉食"
+      ],
+      "calories": 220,
+      "price": 10,
+      "nutrition": {
+        "iron": 1.8,
+        "zinc": 2,
+        "vitaminA": 100,
+        "vitaminC": 12,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c241",
+      "name": "牛肉粉",
+      "canteen": "京元饭堂",
+      "windowName": "犇犇牛肉面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 520,
+      "price": 14,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c242",
+      "name": "牛杂粉",
+      "canteen": "京元饭堂",
+      "windowName": "犇犇牛肉面",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 520,
+      "price": 14,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c243",
+      "name": "瘦肉粉",
+      "canteen": "京元饭堂",
+      "windowName": "犇犇牛肉面",
+      "tags": [
+        "面食"
+      ],
+      "calories": 440,
+      "price": 11,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 16
+      }
+    },
+    {
+      "id": "c244",
+      "name": "猪肝粉",
+      "canteen": "京元饭堂",
+      "windowName": "犇犇牛肉面",
+      "tags": [
+        "面食"
+      ],
+      "calories": 440,
+      "price": 11,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c245",
+      "name": "招牌脆皮鸭饭",
+      "canteen": "京元饭堂",
+      "windowName": "大内脆皮鸭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 640,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c246",
+      "name": "脆皮五花饭",
+      "canteen": "京元饭堂",
+      "windowName": "大内脆皮鸭",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 680,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c247",
+      "name": "蜜汁黑金叉烧饭",
+      "canteen": "京元饭堂",
+      "windowName": "大内脆皮鸭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 660,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c248",
+      "name": "黑椒鸡扒饭",
+      "canteen": "京元饭堂",
+      "windowName": "大内脆皮鸭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 620,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c249",
+      "name": "麻辣香锅饭",
+      "canteen": "京元饭堂",
+      "windowName": "大内脆皮鸭",
+      "tags": [
+        "饭食",
+        "肉食",
+        "重口"
+      ],
+      "calories": 640,
+      "price": 12,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c250",
+      "name": "香油鸡饭",
+      "canteen": "京元饭堂",
+      "windowName": "大内脆皮鸭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 600,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c251",
+      "name": "冒菜·五花肉套餐",
+      "canteen": "京元饭堂",
+      "windowName": "川悦冒菜",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 520,
+      "price": 11,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 20
+      }
+    },
+    {
+      "id": "c252",
+      "name": "冒菜·里脊肉套餐",
+      "canteen": "京元饭堂",
+      "windowName": "川悦冒菜",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 500,
+      "price": 11,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c253",
+      "name": "冒菜·肥牛套餐",
+      "canteen": "京元饭堂",
+      "windowName": "川悦冒菜",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 560,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c254",
+      "name": "水煮肉片",
+      "canteen": "京元饭堂",
+      "windowName": "爱米渔",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 480,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c255",
+      "name": "水煮鸡腿肉",
+      "canteen": "京元饭堂",
+      "windowName": "爱米渔",
+      "tags": [
+        "肉食",
+        "重口"
+      ],
+      "calories": 460,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c256",
+      "name": "水煮黑鱼",
+      "canteen": "京元饭堂",
+      "windowName": "爱米渔",
+      "tags": [
+        "肉食",
+        "高蛋白"
+      ],
+      "calories": 420,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c257",
+      "name": "水煮龙利鱼",
+      "canteen": "京元饭堂",
+      "windowName": "爱米渔",
+      "tags": [
+        "肉食",
+        "高蛋白"
+      ],
+      "calories": 400,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c258",
+      "name": "水煮牛肉",
+      "canteen": "京元饭堂",
+      "windowName": "爱米渔",
+      "tags": [
+        "肉食",
+        "高蛋白"
+      ],
+      "calories": 500,
+      "price": 15,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 28
+      }
+    },
+    {
+      "id": "c259",
+      "name": "水煮鲜虾",
+      "canteen": "京元饭堂",
+      "windowName": "爱米渔",
+      "tags": [
+        "肉食",
+        "高蛋白"
+      ],
+      "calories": 440,
+      "price": 15,
+      "nutrition": {
+        "iron": 2.6,
+        "zinc": 3.2,
+        "vitaminA": 60,
+        "vitaminC": 6,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c260",
+      "name": "牛肉粉",
+      "canteen": "京元饭堂",
+      "windowName": "爱米渔",
+      "tags": [
+        "面食",
+        "肉食"
+      ],
+      "calories": 520,
+      "price": 14,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c261",
+      "name": "龙利鱼粉",
+      "canteen": "京元饭堂",
+      "windowName": "爱米渔",
+      "tags": [
+        "面食",
+        "高蛋白"
+      ],
+      "calories": 440,
+      "price": 13,
+      "nutrition": {
+        "iron": 2,
+        "zinc": 2.2,
+        "vitaminA": 120,
+        "vitaminC": 10,
+        "protein": 22
+      }
+    },
+    {
+      "id": "c262",
+      "name": "鸡腿饭",
+      "canteen": "京元饭堂",
+      "windowName": "北海小镇",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 560,
+      "price": 12,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c263",
+      "name": "鸭腿饭",
+      "canteen": "京元饭堂",
+      "windowName": "北海小镇",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 580,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c264",
+      "name": "照烧鸡排套餐",
+      "canteen": "京元饭堂",
+      "windowName": "北海小镇",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 600,
+      "price": 13,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c265",
+      "name": "吮指脆皮鸡排饭",
+      "canteen": "京元饭堂",
+      "windowName": "猪角猪脚饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 660,
+      "price": 15,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    },
+    {
+      "id": "c266",
+      "name": "隆江猪脚饭",
+      "canteen": "京元饭堂",
+      "windowName": "猪角猪脚饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 680,
+      "price": 15,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 24
+      }
+    },
+    {
+      "id": "c267",
+      "name": "台湾卤肉饭",
+      "canteen": "京元饭堂",
+      "windowName": "猪角猪脚饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 640,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 18
+      }
+    },
+    {
+      "id": "c268",
+      "name": "五香卤鸡腿饭",
+      "canteen": "京元饭堂",
+      "windowName": "猪角猪脚饭",
+      "tags": [
+        "饭食",
+        "肉食"
+      ],
+      "calories": 620,
+      "price": 14,
+      "nutrition": {
+        "iron": 2.2,
+        "zinc": 2.8,
+        "vitaminA": 90,
+        "vitaminC": 8,
+        "protein": 26
+      }
+    }
+  ]
+}

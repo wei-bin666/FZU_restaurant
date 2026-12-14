@@ -1,0 +1,79 @@
+<Slide style={{ width: 1280, height: 720, background: '#0B1521', position: 'relative', padding: 60, fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', flexDirection: 'column' }}>
+
+    <Box style={{ flexDirection: 'column', gap: 10 }}>
+      <Text style={{ fontSize: 14, color: '#6E93B8', letterSpacing: 2 }}>03 / 方案</Text>
+      <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.2 }}>常见做法与本作品的差别</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#2E3F4F', marginTop: 20 }} />
+
+    <Box style={{ flexDirection: 'row', alignItems: 'stretch', gap: 40, marginTop: 40, height: 460 }}>
+
+      <Box style={{ flex: 1, flexDirection: 'column', gap: 18, paddingTop: 4 }}>
+        <Text style={{ fontSize: 15, color: '#7E97B0', letterSpacing: 1.5 }}>常见做法</Text>
+        <Box style={{ flexDirection: 'column', gap: 24 }}>
+          <Box style={{ flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#8A97A6' }}>只认标签</Text>
+            <Text style={{ fontSize: 17, color: '#6B7C8F', lineHeight: 1.5 }}>你说想减肥，它就挑带「低卡」标签的菜。</Text>
+          </Box>
+          <Box style={{ flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#8A97A6' }}>理由模板化</Text>
+            <Text style={{ fontSize: 17, color: '#6B7C8F', lineHeight: 1.5 }}>「这道菜清淡少油」，换成谁都这么说。</Text>
+          </Box>
+          <Box style={{ flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#8A97A6' }}>没有记忆</Text>
+            <Text style={{ fontSize: 17, color: '#6B7C8F', lineHeight: 1.5 }}>连着三天点同一道菜，它不会提醒你换一换。</Text>
+          </Box>
+          <Box style={{ flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#8A97A6' }}>数字靠模型生成</Text>
+            <Text style={{ fontSize: 17, color: '#6B7C8F', lineHeight: 1.5 }}>热量与蛋白常是「估」出来的，看着合理但无法核对。</Text>
+          </Box>
+          <Box style={{ flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#8A97A6' }}>网络一断就废</Text>
+            <Text style={{ fontSize: 17, color: '#6B7C8F', lineHeight: 1.5 }}>没有兜底，现场卡住就是零分。</Text>
+          </Box>
+        </Box>
+      </Box>
+
+      <Box style={{ width: 40, position: 'relative', alignItems: 'center', justifyContent: 'center' }}>
+        <Box style={{ position: 'absolute', top: 0, bottom: 0, left: 19, width: 1, background: '#2E3F4F' }} />
+        <Box style={{ position: 'relative', width: 35, height: 35, borderRadius: 18, background: '#0B1521', border: '1px solid #2E3F4F', alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ fontSize: 13, color: '#63A7D4', fontWeight: 'bold' }}>VS</Text>
+        </Box>
+      </Box>
+
+      <Box style={{ flex: 1, background: 'rgba(99,167,212,0.08)', borderRadius: 8, padding: 24, flexDirection: 'column', gap: 18 }}>
+        <Text style={{ fontSize: 15, color: '#8FBCE4', letterSpacing: 1.5 }}>本作品</Text>
+        <Box style={{ flexDirection: 'column', gap: 20 }}>
+          <Box style={{ flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>先算账</Text>
+            <Text style={{ fontSize: 17, color: '#C9CCCE', lineHeight: 1.5 }}>读近几天记录，算出铁、锌、维A、维C、蛋白哪项不足。</Text>
+          </Box>
+          <Box style={{ flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>理由可追溯</Text>
+            <Text style={{ fontSize: 17, color: '#C9CCCE', lineHeight: 1.5 }}>「你这三天蛋白质没吃够，这顿补 26g。」</Text>
+          </Box>
+          <Box style={{ flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>有记忆</Text>
+            <Text style={{ fontSize: 17, color: '#C9CCCE', lineHeight: 1.5 }}>检测重复度，同款吃多了主动换方向。</Text>
+          </Box>
+          <Box style={{ flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>数字靠计算</Text>
+            <Text style={{ fontSize: 17, color: '#C9CCCE', lineHeight: 1.5 }}>营养值由本地代码算出，模型只负责把话说清楚。</Text>
+          </Box>
+          <Box style={{ flexDirection: 'column', gap: 4 }}>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>有兜底</Text>
+            <Text style={{ fontSize: 17, color: '#C9CCCE', lineHeight: 1.5 }}>断网、超时、格式错，自动降级，仍能完整演示。</Text>
+          </Box>
+        </Box>
+      </Box>
+
+    </Box>
+
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 670, left: 60, right: 60, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#5F7183' }}>福大智能干饭管家</Text>
+    <Text style={{ fontSize: 14, color: '#5F7183' }}>04</Text>
+  </Box>
+</Slide>

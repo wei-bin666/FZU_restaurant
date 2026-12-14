@@ -1,0 +1,76 @@
+<Slide style={{ width: 1280, height: 720, background: '#0B1521', position: 'relative', padding: 60, fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', flexDirection: 'column' }}>
+
+    <Box style={{ flexDirection: 'column', gap: 10 }}>
+      <Text style={{ fontSize: 14, color: '#6E93B8', letterSpacing: 2 }}>10 / 码道</Text>
+      <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.2 }}>码道不是补全工具，是全程搭档</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#2E3F4F', marginTop: 20 }} />
+
+    <Box style={{ flexDirection: 'row', gap: 44, marginTop: 34, height: 336 }}>
+
+      <Box style={{ width: 600, flexDirection: 'column', gap: 16 }}>
+
+        <Box style={{ flexDirection: 'column', gap: 5 }}>
+          <Box style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
+            <Text style={{ fontSize: 13, color: '#63A7D4', letterSpacing: 1.5 }}>01 需求拆解</Text>
+          </Box>
+          <Text style={{ fontSize: 17, color: '#D6E4F0', lineHeight: 1.5 }}>把「做个食堂推荐助手」拆成功能清单、数据字段、接口划分，先定边界再动手</Text>
+        </Box>
+        <Box style={{ width: '100%', height: 1, background: '#2E3F4F' }} />
+
+        <Box style={{ flexDirection: 'column', gap: 5 }}>
+          <Text style={{ fontSize: 13, color: '#63A7D4', letterSpacing: 1.5 }}>02 架构评审</Text>
+          <Text style={{ fontSize: 17, color: '#D6E4F0', lineHeight: 1.5 }}>每次动手前先让它复述方案，「AI 挂了怎么办」就是这一步被问出来的</Text>
+        </Box>
+        <Box style={{ width: '100%', height: 1, background: '#2E3F4F' }} />
+
+        <Box style={{ flexDirection: 'column', gap: 5 }}>
+          <Text style={{ fontSize: 13, color: '#63A7D4', letterSpacing: 1.5 }}>03 生成与重构</Text>
+          <Text style={{ fontSize: 17, color: '#D6E4F0', lineHeight: 1.5 }}>单文件原型拆成六个模块；推荐打分、图表渲染、响应式布局由对话生成</Text>
+        </Box>
+        <Box style={{ width: '100%', height: 1, background: '#2E3F4F' }} />
+
+        <Box style={{ flexDirection: 'column', gap: 5 }}>
+          <Text style={{ fontSize: 13, color: '#63A7D4', letterSpacing: 1.5 }}>04 排错调试</Text>
+          <Text style={{ fontSize: 17, color: '#D6E4F0', lineHeight: 1.5 }}>靠终端日志与健康检查接口，定位到一次不会报错的故障（见右）</Text>
+        </Box>
+
+      </Box>
+
+      <Box style={{ width: 516, flexDirection: 'column', gap: 12, padding: 24, background: '#12202E', border: '1px solid #2E3F4F', borderRadius: 6 }}>
+        <Text style={{ fontSize: 13, color: '#63A7D4', letterSpacing: 2 }}>真实案例</Text>
+        <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.3 }}>AI 静默降级：一次不报错的故障</Text>
+        <Box style={{ flexDirection: 'column', gap: 9, marginTop: 4 }}>
+          <Text style={{ fontSize: 15, color: '#A9CFE7', lineHeight: 1.55 }}>
+            <span style={{ color: '#8A97A6' }}>现象　</span>页面正常、菜谱能看，只有对话不干活
+          </Text>
+          <Text style={{ fontSize: 15, color: '#A9CFE7', lineHeight: 1.55 }}>
+            <span style={{ color: '#8A97A6' }}>排查　</span>健康检查返回 enabled:false，说明后端连不上模型
+          </Text>
+          <Text style={{ fontSize: 15, color: '#A9CFE7', lineHeight: 1.55 }}>
+            <span style={{ color: '#8A97A6' }}>根因　</span>地址拼成 modelarts-mas，路径误写成 /v1
+          </Text>
+          <Text style={{ fontSize: 15, color: '#A9CFE7', lineHeight: 1.55 }}>
+            <span style={{ color: '#8A97A6' }}>修复　</span>改为 modelarts-maas + /v2，重启即通
+          </Text>
+        </Box>
+        <Box style={{ width: '100%', height: 1, background: '#2E3F4F', marginTop: 2 }} />
+        <Text style={{ fontSize: 15, color: '#FFFFFF', lineHeight: 1.5 }}>教训：AI 的失败常常是静默的，必须自己造一层可观测性。</Text>
+      </Box>
+
+    </Box>
+
+    <Box style={{ marginTop: 26, height: 56, background: '#2A5E96', borderRadius: 4, flexDirection: 'row', alignItems: 'center', paddingLeft: 24, paddingRight: 24 }}>
+      <Text style={{ fontSize: 18, color: '#FFFFFF', lineHeight: 1.4 }}>
+        <span style={{ fontWeight: 'bold' }}>证据：</span>需求拆解、代码生成、重构、排错的对话与 Prompt 迭代，已整理进 codearts_proof/
+      </Text>
+    </Box>
+
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 670, left: 60, right: 60, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#5F7183' }}>福大智能干饭管家</Text>
+    <Text style={{ fontSize: 14, color: '#5F7183' }}>11</Text>
+  </Box>
+</Slide>

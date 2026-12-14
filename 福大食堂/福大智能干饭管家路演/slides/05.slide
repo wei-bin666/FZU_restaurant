@@ -1,0 +1,72 @@
+<Slide style={{ width: 1280, height: 720, background: '#0B1521', position: 'relative', padding: 60, fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', flexDirection: 'column' }}>
+
+    <Box style={{ flexDirection: 'column', gap: 10 }}>
+      <Text style={{ fontSize: 14, color: '#6E93B8', letterSpacing: 2 }}>04 / 引擎</Text>
+      <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.2 }}>五步算出这顿该吃什么</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#2E3F4F', marginTop: 20 }} />
+
+    <Box style={{ position: 'relative', height: 280, marginTop: 44 }}>
+      <Box style={{ position: 'absolute', top: 19, left: 0, right: 0, height: 1, background: '#2E3F4F' }} />
+      <Box style={{ flexDirection: 'row', gap: 18, height: '100%' }}>
+
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 16 }}>
+          <Box style={{ width: 38, height: 38, borderRadius: 19, background: '#0B1521', border: '1px solid #63A7D4', alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#63A7D4' }}>01</Text>
+          </Box>
+          <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.3 }}>读取记录</Text>
+          <Text style={{ fontSize: 15, color: '#A9CFE7', lineHeight: 1.65 }}>近三天在哪吃、吃了什么、花了多少。</Text>
+        </Box>
+
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 16 }}>
+          <Box style={{ width: 38, height: 38, borderRadius: 19, background: '#0B1521', border: '1px solid #63A7D4', alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#63A7D4' }}>02</Text>
+          </Box>
+          <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.3 }}>算出缺口</Text>
+          <Text style={{ fontSize: 15, color: '#A9CFE7', lineHeight: 1.65 }}>铁、锌、维A、维C、蛋白五项对照每日目标。</Text>
+        </Box>
+
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 16 }}>
+          <Box style={{ width: 38, height: 38, borderRadius: 19, background: '#0B1521', border: '1px solid #63A7D4', alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#63A7D4' }}>03</Text>
+          </Box>
+          <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.3 }}>硬约束过滤</Text>
+          <Text style={{ fontSize: 15, color: '#A9CFE7', lineHeight: 1.65 }}>忌口、过敏、预算、热量上限，先砍掉不能吃的。</Text>
+        </Box>
+
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 16 }}>
+          <Box style={{ width: 38, height: 38, borderRadius: 19, background: '#0B1521', border: '1px solid #63A7D4', alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#63A7D4' }}>04</Text>
+          </Box>
+          <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.3 }}>打分排序</Text>
+          <Text style={{ fontSize: 15, color: '#A9CFE7', lineHeight: 1.65 }}>缺口匹配度为主，叠加口味与重复度惩罚。</Text>
+        </Box>
+
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 16 }}>
+          <Box style={{ width: 38, height: 38, borderRadius: 19, background: '#0B1521', border: '1px solid #63A7D4', alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#63A7D4' }}>05</Text>
+          </Box>
+          <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.3 }}>生成表达</Text>
+          <Text style={{ fontSize: 15, color: '#A9CFE7', lineHeight: 1.65 }}>大模型把算好的结果讲成人话，不参与计算。</Text>
+        </Box>
+
+      </Box>
+    </Box>
+
+    <Box style={{ marginTop: 32, background: 'rgba(99,167,212,0.09)', borderRadius: 8, padding: 24, flexDirection: 'row', alignItems: 'center', gap: 40 }}>
+      <Text style={{ fontSize: 15, color: '#8FBCE4', letterSpacing: 1.5, width: 64 }}>输出</Text>
+      <Box style={{ flexDirection: 'row', gap: 48, alignItems: 'center' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>一道菜</Text>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>一句能追溯的理由</Text>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>一组可核对的营养数字</Text>
+      </Box>
+    </Box>
+
+  </Box>
+
+  <Box style={{ position: 'absolute', top: 670, left: 60, right: 60, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#5F7183' }}>福大智能干饭管家</Text>
+    <Text style={{ fontSize: 14, color: '#5F7183' }}>05</Text>
+  </Box>
+</Slide>

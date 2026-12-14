@@ -1,0 +1,12 @@
+{
+  "name": "fzu-dining-butler",
+  "version": "1.0.0",
+  "private": true,
+  "description": "福大智能干饭管家 - 纯前端营养推荐 + 可选 AI 代理",
+  "scripts": {
+    "start": "node server.js",
+    "models": "node list-models.js",
+    "probe": "node probe-models.js",
+    "vendor": "node download-echarts.js"
+  }
+}
